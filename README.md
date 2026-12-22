@@ -24,5 +24,5 @@ Desenvolvedor em formação, de Campinas/SP. Trabalho com HTML, CSS, JavaScript 
 |---|---|
 | **[pokemon-tcg-site](https://github.com/Vini-Escanavaque/pokemon-tcg-site)** | Site de Pokémon TCG, foco em layout e apresentação de produtos — 🌐 [tophitstcg.netlify.app](https://tophitstcg.netlify.app) |
 | **[loja](https://github.com/Vini-Escanavaque/loja)** | Projeto de loja virtual em HTML/CSS |
-| **[site-exposi-o-de-roupa](https://github.com/Vini-Escanavaque/site-exposi-o-de-roupa)** | Site de exposição de roupas |
+| **[site-exposicao-de-roupa](https://github.com/Vini-Escanavaque/site-exposicao-de-roupa)** | Site de exposição de roupas |
 | **[snakevlr1](https://github.com/Vini-Escanavaque/snakevlr1)** | Projetos em Python, incluindo quiz e jogo |
