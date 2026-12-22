@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:1a0533,100:ff003c&height=200&section=header&text=VINICIUS%20ESCANAVAQUE&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=do%20you%20like%20scary%20movies%3F%20%F0%9F%94%AA&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:1a0533,100:ff003c&height=200&section=header&text=VINICIUS%20ESCANAVAQUE&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=desenvolvedor%20em%20forma%C3%A7%C3%A3o%20%F0%9F%91%BB&descAlignY=58&descSize=16" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=FF003C&center=true&vCenter=true&width=620&lines=Desenvolvedor+em+forma%C3%A7%C3%A3o+%F0%9F%91%BB;HTML+%7C+CSS+%7C+JavaScript+%7C+Python;Campinas%2FSP+%F0%9F%93%8D;hello%2C+Sidney...+%F0%9F%94%AA" alt="Typing SVG"/>
 
@@ -10,14 +10,14 @@
 
 ### 👻 Sobre mim
 
-Apaixonado pelo mundo dos games 🎮 — foi esse universo que me puxou pra tecnologia. Comecei a me interessar de verdade no **início de 2022**, quando iniciei minha faculdade, e desde então venho estudando e construindo projetos.
+Apaixonado pelo mundo dos games 🎮 — foi esse universo que me puxou pra tecnologia. Desde **2017/2018** eu ficava vendo uns amigos mexerem com programação e comecei a curtir ali; no **início de 2022** iniciei minha faculdade e passei a estudar e construir projetos de verdade.
 
 Desenvolvedor em formação, de **Campinas/SP**, focado em criar sites e projetos práticos com **HTML, CSS, JavaScript e Python**. Gosto de transformar ideias em projetos reais — de sites de loja a jogos e páginas interativas — sempre no modo dark. 🌃
 
 - 🔭 Atualmente aprofundando estudos em desenvolvimento web
 - 🌱 Construindo projetos práticos para portfólio
 - 🎯 Buscando oportunidades para crescer como desenvolvedor
-- 🎮 Amante de games desde sempre, na tecnologia desde 2022
+- 🎮 Apaixonado por games, na programação desde 2017/2018
 - 👻 Fã de terror, Dead by Daylight e do Ghostface
 
 ---
