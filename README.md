@@ -1,7 +1,7 @@
 <p align="center"><img src="https://raw.githubusercontent.com/Vini-Escanavaque/Vini-Escanavaque/67748fd/.github/assets/banner-ghostface-games.png" width="860" alt="Banner Ghostface games - Vinicius Escanavaque"/></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Vini-Escanavaque/Vini-Escanavaque/96d2bd8/.github/assets/profile.svg" width="860" alt="Vinicius Escanavaque - GitHub profile" />
+  <img src="https://raw.githubusercontent.com/Vini-Escanavaque/Vini-Escanavaque/c2be674/.github/assets/profile.svg" width="860" alt="Vinicius Escanavaque - GitHub profile" />
 </p>
 
 <p align="center">
