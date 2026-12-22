@@ -7,7 +7,6 @@
 <p align="center">
   <a href="https://www.instagram.com/vini_escanavaque/"><img src="https://img.shields.io/badge/Instagram-0d0221?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram"/></a>
   <a href="https://www.twitch.tv/reapervx1"><img src="https://img.shields.io/badge/Twitch-0d0221?style=for-the-badge&logo=twitch&logoColor=9146FF" alt="Twitch"/></a>
-  <a href="https://github.com/Vini-Escanavaque"><img src="https://img.shields.io/badge/GitHub-0d0221?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
 ---
