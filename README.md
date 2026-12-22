@@ -1,3 +1,5 @@
+<p align="center"><img src="./.github/assets/fundo-games-cyberpunk.svg" width="860" alt="Fundo games cyberpunk"/></p>
+
 <p align="center">
   <img src="./.github/assets/profile.svg" width="860" alt="Vinicius Escanavaque - GitHub profile" />
 </p>
