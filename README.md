@@ -10,11 +10,14 @@
 
 ### 👻 Sobre mim
 
+Apaixonado pelo mundo dos games 🎮 — foi esse universo que me puxou pra tecnologia. Comecei a me interessar de verdade no **início de 2022**, quando iniciei minha faculdade, e desde então venho estudando e construindo projetos.
+
 Desenvolvedor em formação, de **Campinas/SP**, focado em criar sites e projetos práticos com **HTML, CSS, JavaScript e Python**. Gosto de transformar ideias em projetos reais — de sites de loja a jogos e páginas interativas — sempre no modo dark. 🌃
 
 - 🔭 Atualmente aprofundando estudos em desenvolvimento web
 - 🌱 Construindo projetos práticos para portfólio
 - 🎯 Buscando oportunidades para crescer como desenvolvedor
+- 🎮 Amante de games desde sempre, na tecnologia desde 2022
 - 👻 Fã de terror, Dead by Daylight e do Ghostface
 
 ---
