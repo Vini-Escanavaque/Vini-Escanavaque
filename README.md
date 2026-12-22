@@ -1,7 +1,7 @@
 <p align="center"><img src="https://raw.githubusercontent.com/Vini-Escanavaque/Vini-Escanavaque/67748fd/.github/assets/banner-ghostface-games.png" width="860" alt="Banner Ghostface games - Vinicius Escanavaque"/></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Vini-Escanavaque/Vini-Escanavaque/a0aa482/.github/assets/profile.svg" width="860" alt="Vinicius Escanavaque - GitHub profile" />
+  <img src="https://raw.githubusercontent.com/Vini-Escanavaque/Vini-Escanavaque/7d63d32/.github/assets/profile.svg" width="860" alt="Vinicius Escanavaque - GitHub profile" />
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 Apaixonado pelo mundo dos games 🎮 — foi esse universo que me puxou pra tecnologia. Desde **2017/2018** eu ficava vendo uns amigos mexerem com programação e comecei a curtir ali; no **início de 2022** iniciei minha faculdade e passei a estudar e construir projetos de verdade.
 
-Desenvolvedor em formação, de Campinas/SP. Trabalho com HTML, CSS, JavaScript e TypeScript na web; Python, PHP, Java, SQL e Go no back-end; e C, C++ e C# em jogos e desempenho.
+Desenvolvedor em formação e estudante de ADS (Análise e Desenvolvimento de Sistemas), de Campinas/SP. Trabalho com HTML, CSS, JavaScript e TypeScript na web; Python, PHP, Java, SQL e Go no back-end; e C, C++ e C# em jogos e desempenho.
 
 ### 🔪 Projetos em destaque
 
