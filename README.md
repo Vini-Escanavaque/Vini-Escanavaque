@@ -16,7 +16,7 @@
 
 Apaixonado pelo mundo dos games 🎮 — foi esse universo que me puxou pra tecnologia. Desde **2017/2018** eu ficava vendo uns amigos mexerem com programação e comecei a curtir ali; no **início de 2022** iniciei minha faculdade e passei a estudar e construir projetos de verdade.
 
-Desenvolvedor em formação, de **Campinas/SP**, focado em **HTML, CSS, JavaScript e Python**.
+Desenvolvedor em formação, de Campinas/SP. Trabalho com HTML, CSS, JavaScript e TypeScript na web; Python, PHP, Java, SQL e Go no back-end; e C, C++ e C# em jogos e desempenho.
 
 ### 🔪 Projetos em destaque
 
