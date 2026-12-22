@@ -1,4 +1,4 @@
-<p align="center"><img src="./.github/assets/banner-ghostface-games.png" width="860" alt="Banner Ghostface games - Vinicius Escanavaque"/></p>
+<p align="center"><img src="./.github/assets/banner-ghostface-games.png?v=2" width="860" alt="Banner Ghostface games - Vinicius Escanavaque"/></p>
 
 <p align="center">
   <img src="./.github/assets/profile.svg" width="860" alt="Vinicius Escanavaque - GitHub profile" />
